@@ -69,6 +69,6 @@ Reservations List:
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/your-username/little-lemon-booking-fullstack.git
+git clone https://github.com/redasalimi/little-lemon-booking-fullstack.git
 cd little-lemon-booking-fullstack
 
